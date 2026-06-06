@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Blood Camps</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Blood Donation Camp Module</div>
+      <div class="section-meta">2 screens · Listing · Camp Details & Registration</div>
+    </div>
+    <div class="screen-grid">
+
+      <div class="screen">
+        <div class="screen-label">CAMP LISTING <span class="screen-num">C-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Donation Camps</div></div>
+          <div class="wf-body">
+            <div class="wf-input" style="display:flex;gap:5px;align-items:center;margin-bottom:2px;"><span style="font-size:8px;">🔍</span><span>Search camps...</span></div>
+            <div class="wf-row" style="gap:4px;">
+              <div class="wf-chip">📍 Nearby</div>
+              <div class="wf-chip">🗓 Upcoming</div>
+              <div class="wf-chip">All Groups</div>
+            </div>
+            <div class="wf-col" style="gap:5px;">
+              <div class="wf-card">
+                <div style="height:35px;background:var(--wire-dark);border-radius:2px;margin-bottom:5px;display:flex;align-items:center;justify-content:center;"><span style="font-size:7px;color:var(--text-light);">[ CAMP BANNER ]</span></div>
+                <div class="wf-list-title">KIMS Blood Drive 2025</div>
+                <div class="wf-list-sub">Nov 15 · 9AM–4PM · KIMS Hospital, Secunderabad</div>
+                <div class="wf-row" style="justify-content:space-between;margin-top:4px;">
+                  <div class="wf-row" style="gap:3px;"><div class="wf-chip">0.8 KM</div><div class="wf-chip">48 REGISTERED</div></div>
+                  <div class="wf-tag dark">REGISTER</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div style="height:35px;background:var(--wire-dark);border-radius:2px;margin-bottom:5px;"></div>
+                <div class="wf-list-title">Rotary Club Blood Camp</div>
+                <div class="wf-list-sub">Nov 20 · 10AM–2PM · Jubilee Hills Club</div>
+                <div class="wf-row" style="justify-content:space-between;margin-top:4px;">
+                  <div class="wf-row" style="gap:3px;"><div class="wf-chip">2.1 KM</div><div class="wf-chip">24 REGISTERED</div></div>
+                  <div class="wf-tag light">REGISTER</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-bottom-nav">
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Home</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Requests</div></div>
+            <div class="wf-nav-item active"><div class="wf-nav-icon"></div><div class="wf-nav-label">Camps</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Alerts</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Profile</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">CAMP DETAILS <span class="screen-num">C-02</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← Camp Details</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div class="wf-col" style="gap:5px;">
+              <div style="height:55px;background:var(--wire-dark);border-radius:2px;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><span style="font-size:7px;color:var(--text-light);">[ BANNER IMAGE ]</span></div>
+              <div class="wf-list-title" style="font-size:10px;">KIMS Blood Drive 2025</div>
+              <div class="wf-row" style="gap:4px;flex-wrap:wrap;">
+                <div class="wf-chip">🗓 Nov 15, 2025</div>
+                <div class="wf-chip">⏰ 9AM–4PM</div>
+                <div class="wf-chip">48 Registered</div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-card-title">Organizer</div>
+                <div class="wf-row" style="gap:5px;">
+                  <div class="wf-avatar"></div>
+                  <div><div class="wf-list-title">KIMS Hospitals</div><div class="wf-tag dark" style="margin-top:2px;">VERIFIED ORG</div></div>
+                </div>
+              </div>
+              <div class="wf-map" style="height:50px;"><span>[ MAP · KIMS Secunderabad ]</span></div>
+              <div class="wf-card">
+                <div class="wf-card-title">Schedule</div>
+                <div class="wf-list-sub">Registration: 9AM | Screening: 9:30AM<br>Donation: 10AM–4PM | Refreshments included</div>
+              </div>
+            </div>
+            <div class="wf-btn">REGISTER FOR THIS CAMP</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

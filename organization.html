@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Organization</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Organization Module</div>
+      <div class="section-meta">3 screens · Dashboard · Create Camp · Manage Registrations</div>
+    </div>
+    <div class="screen-grid">
+
+      <div class="screen">
+        <div class="screen-label">ORG DASHBOARD <span class="screen-num">O-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Organization Portal</div><div class="wf-tag dark">VERIFIED</div></div>
+          <div class="wf-body">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;">
+              <div class="wf-card" style="text-align:center;"><div style="font-size:18px;font-weight:700;font-family:'IBM Plex Mono',monospace;">3</div><div style="font-size:5px;color:var(--text-light);">ACTIVE CAMPS</div></div>
+              <div class="wf-card" style="text-align:center;"><div style="font-size:18px;font-weight:700;font-family:'IBM Plex Mono',monospace;">142</div><div style="font-size:5px;color:var(--text-light);">REGISTRATIONS</div></div>
+            </div>
+            <div class="wf-btn">+ CREATE NEW CAMP</div>
+            <div style="font-size:7px;font-weight:600;">Active Camps</div>
+            <div class="wf-col" style="gap:4px;">
+              <div class="wf-card">
+                <div class="wf-row" style="justify-content:space-between;">
+                  <div><div class="wf-list-title">KIMS Blood Drive</div><div class="wf-list-sub">Nov 15 · 9AM–4PM · 48 registered</div></div>
+                  <div class="wf-tag dark">LIVE</div>
+                </div>
+                <div class="wf-progress" style="margin-top:5px;"><div class="wf-progress-fill" style="width:65%"></div></div>
+                <div style="font-size:5px;color:var(--text-light);margin-top:2px;">65% capacity</div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-row" style="justify-content:space-between;">
+                  <div><div class="wf-list-title">Rotary Club Drive</div><div class="wf-list-sub">Nov 20 · 10AM–2PM · 24 registered</div></div>
+                  <div class="wf-tag light">UPCOMING</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">CREATE CAMP <span class="screen-num">O-02</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← Create Camp</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div class="wf-col" style="gap:5px;flex:1;overflow:hidden;">
+              <div><div class="wf-input-label">Camp Name</div><div class="wf-input">KIMS Blood Drive 2025</div></div>
+              <div><div class="wf-input-label">Venue</div><div class="wf-input">KIMS Hospital, Secunderabad</div></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+                <div><div class="wf-input-label">Date</div><div class="wf-input">Nov 15, 2025</div></div>
+                <div><div class="wf-input-label">Time</div><div class="wf-input">9AM – 4PM</div></div>
+              </div>
+              <div><div class="wf-input-label">Description</div><div class="wf-input" style="height:28px;align-items:flex-start;">Annual blood donation camp...</div></div>
+              <div><div class="wf-input-label">Expected Donors</div><div class="wf-input">75</div></div>
+              <div class="wf-card" style="border:1px dashed var(--border-dark);text-align:center;padding:6px;">
+                <div style="font-size:6px;">🖼 Add Camp Banner</div>
+              </div>
+            </div>
+            <div class="wf-btn">PUBLISH CAMP</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">CAMP REGISTRATIONS <span class="screen-num">O-03</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← KIMS Blood Drive</div></div>
+          <div class="wf-body">
+            <div class="wf-seg" style="margin-bottom:6px;">
+              <div class="wf-seg-item active">All (48)</div>
+              <div class="wf-seg-item">Attended (32)</div>
+              <div class="wf-seg-item">Pending (16)</div>
+            </div>
+            <div class="wf-col" style="gap:4px;">
+              <div class="wf-list-item"><div class="wf-avatar"></div><div class="wf-list-text"><div class="wf-list-title">Suresh Babu</div><div class="wf-list-sub">B+ · Registered Oct 31</div></div><div class="wf-tag dark">ATTENDED</div></div>
+              <div class="wf-list-item"><div class="wf-avatar"></div><div class="wf-list-text"><div class="wf-list-title">Ananya Singh</div><div class="wf-list-sub">A+ · Registered Nov 1</div></div><div class="wf-tag dark">ATTENDED</div></div>
+              <div class="wf-list-item"><div class="wf-avatar"></div><div class="wf-list-text"><div class="wf-list-title">Rahul Nair</div><div class="wf-list-sub">O+ · Registered Nov 2</div></div><div class="wf-tag light">PENDING</div></div>
+              <div class="wf-list-item"><div class="wf-avatar"></div><div class="wf-list-text"><div class="wf-list-title">Divya Patel</div><div class="wf-list-sub">AB- · Registered Nov 3</div></div><div class="wf-tag light">PENDING</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

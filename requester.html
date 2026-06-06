@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Requester Module</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Requester Module</div>
+      <div class="section-meta">5 screens · Dashboard · Create Request · Track · Donor Match</div>
+    </div>
+    <div class="screen-grid">
+
+      <!-- Requester Dashboard -->
+      <div class="screen">
+        <div class="screen-label">REQUESTER DASHBOARD <span class="screen-num">R-01</span></div>
+        <div class="phone-frame" style="position:relative;">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar">
+            <div class="wf-appbar-title">BloodLink</div>
+            <div class="wf-appbar-icons">
+              <div class="wf-icon"><span>🔔</span></div>
+              <div class="wf-avatar"></div>
+            </div>
+          </div>
+          <div class="wf-body">
+            <div class="wf-card" style="background:var(--accent);color:#fff;">
+              <div style="font-size:7px;opacity:0.7;margin-bottom:3px;">Active Request</div>
+              <div class="wf-row" style="justify-content:space-between;">
+                <div>
+                  <div style="font-size:9px;font-weight:600;">O- Blood · 2 Units</div>
+                  <div style="font-size:6px;opacity:0.7;margin-top:2px;">NIMS Hospital · Posted 20 min ago</div>
+                </div>
+                <div class="wf-tag light" style="background:rgba(255,255,255,0.2);color:#fff;border-color:rgba(255,255,255,0.3);">ACTIVE</div>
+              </div>
+              <div style="margin-top:6px;" class="wf-row" style="gap:4px;">
+                <div class="wf-btn" style="flex:1;background:rgba(255,255,255,0.2);font-size:6px;padding:4px;">TRACK</div>
+                <div class="wf-btn" style="flex:1;background:rgba(255,255,255,0.2);font-size:6px;padding:4px;">3 DONORS</div>
+              </div>
+            </div>
+            <div class="wf-btn">+ NEW BLOOD REQUEST</div>
+            <div style="font-size:7px;font-weight:600;">Nearby Blood Banks</div>
+            <div class="wf-list-item">
+              <div style="font-size:10px;">🏦</div>
+              <div class="wf-list-text"><div class="wf-list-title">Hyderabad Blood Bank</div><div class="wf-list-sub">0.8 km · O- Available: 12 units</div></div>
+              <div class="wf-tag dark">CALL</div>
+            </div>
+            <div class="wf-list-item">
+              <div style="font-size:10px;">🏦</div>
+              <div class="wf-list-text"><div class="wf-list-title">NIMS Blood Centre</div><div class="wf-list-sub">1.1 km · Multiple groups</div></div>
+              <div class="wf-tag dark">CALL</div>
+            </div>
+          </div>
+          <div class="wf-sos">SOS</div>
+          <div class="wf-bottom-nav">
+            <div class="wf-nav-item active"><div class="wf-nav-icon"></div><div class="wf-nav-label">Home</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Requests</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Camps</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Alerts</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Profile</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Create Request -->
+      <div class="screen">
+        <div class="screen-label">CREATE BLOOD REQUEST <span class="screen-num">R-02</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← New Request</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div class="wf-col" style="gap:5px;flex:1;overflow:hidden;">
+              <div><div class="wf-input-label">Patient Name</div><div class="wf-input">Priya Sharma</div></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+                <div><div class="wf-input-label">Blood Group</div><div class="wf-input" style="display:flex;justify-content:space-between;"><span>O Negative</span><span>▾</span></div></div>
+                <div><div class="wf-input-label">Units Needed</div><div class="wf-input" style="display:flex;justify-content:space-between;"><span>2</span><span>+ −</span></div></div>
+              </div>
+              <div><div class="wf-input-label">Hospital Name</div><div class="wf-input">NIMS Hospital</div></div>
+              <div><div class="wf-input-label">Hospital Address</div><div class="wf-input">Punjagutta, Hyderabad</div></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+                <div><div class="wf-input-label">Required Date</div><div class="wf-input">Today</div></div>
+                <div><div class="wf-input-label">Priority</div><div class="wf-seg"><div class="wf-seg-item active">URGENT</div><div class="wf-seg-item">STD</div></div></div>
+              </div>
+              <div class="wf-card" style="border:1px dashed var(--border-dark);text-align:center;padding:8px;">
+                <div style="font-size:8px;margin-bottom:2px;">📎</div>
+                <div style="font-size:6px;color:var(--text-mid);">Upload Medical Proof</div>
+                <div style="font-size:5px;color:var(--text-light);">Doctor's prescription, hospital letter</div>
+              </div>
+            </div>
+            <div class="wf-btn">SUBMIT REQUEST</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Request Tracking -->
+      <div class="screen">
+        <div class="screen-label">REQUEST TRACKING <span class="screen-num">R-03</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← Track Request</div><div style="font-size:6px;color:var(--text-light);font-family:'IBM Plex Mono',monospace;">#BL20241012</div></div>
+          <div class="wf-body">
+            <div class="wf-card">
+              <div class="wf-row" style="justify-content:space-between;">
+                <div><div style="font-size:7px;font-weight:600;">O− · 2 Units · Urgent</div><div style="font-size:5px;color:var(--text-mid);">NIMS Hospital</div></div>
+                <div class="wf-tag dark">LIVE</div>
+              </div>
+            </div>
+            <div class="wf-col" style="gap:0;padding:4px 0;">
+              <div class="wf-step-row"><div class="wf-step-dot done"></div><div><div class="wf-list-title">Request Submitted</div><div class="wf-list-sub">10:32 AM · Auto confirmed</div></div></div>
+              <div class="wf-step-line"></div>
+              <div class="wf-step-row"><div class="wf-step-dot done"></div><div><div class="wf-list-title">Under Verification</div><div class="wf-list-sub">10:34 AM · Docs reviewed</div></div></div>
+              <div class="wf-step-line"></div>
+              <div class="wf-step-row"><div class="wf-step-dot done"></div><div><div class="wf-list-title">Approved</div><div class="wf-list-sub">10:36 AM · Admin approved</div></div></div>
+              <div class="wf-step-line"></div>
+              <div class="wf-step-row"><div class="wf-step-dot done"></div><div><div class="wf-list-title">Donors Notified</div><div class="wf-list-sub">10:36 AM · 12 donors alerted</div></div></div>
+              <div class="wf-step-line"></div>
+              <div class="wf-step-row"><div class="wf-step-dot active"></div><div><div class="wf-list-title" style="color:var(--accent);">Donor Accepted</div><div class="wf-list-sub">10:41 AM · 2 donors confirmed</div></div></div>
+              <div class="wf-step-line" style="background:var(--border);"></div>
+              <div class="wf-step-row"><div class="wf-step-dot"></div><div><div class="wf-list-title" style="color:var(--text-light);">Donation Completed</div><div class="wf-list-sub">Awaiting</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Donor Match -->
+      <div class="screen">
+        <div class="screen-label">DONOR MATCH SCREEN <span class="screen-num">R-04</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← Accepted Donors</div><div class="wf-tag dark">2 MATCHED</div></div>
+          <div class="wf-body">
+            <div style="font-size:7px;color:var(--text-mid);margin-bottom:4px;">2 donors confirmed for your request</div>
+            <div class="wf-col" style="gap:6px;">
+              <div class="wf-card">
+                <div class="wf-row" style="justify-content:space-between;margin-bottom:5px;">
+                  <div class="wf-row" style="gap:5px;">
+                    <div class="wf-avatar lg" style="position:relative;">
+                      <div style="position:absolute;bottom:0;right:0;width:8px;height:8px;background:#444;border-radius:50%;border:1px solid #fff;"></div>
+                    </div>
+                    <div>
+                      <div class="wf-list-title">Arun Mehta</div>
+                      <div class="wf-row" style="gap:3px;margin-top:1px;">
+                        <div class="wf-blood-badge" style="width:14px;height:14px;font-size:5px;">O−</div>
+                        <div class="wf-tag dark" style="font-size:4px;">VERIFIED</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div class="wf-tag light">1.2 KM</div>
+                    <div style="font-size:5px;color:var(--text-mid);margin-top:2px;">ETA 8 min</div>
+                  </div>
+                </div>
+                <div class="wf-row" style="gap:5px;">
+                  <div class="wf-btn ghost" style="flex:1;font-size:6px;padding:4px;">📞 CALL</div>
+                  <div class="wf-btn" style="flex:2;font-size:6px;padding:4px;">💬 SECURE CHAT</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-row" style="justify-content:space-between;margin-bottom:5px;">
+                  <div class="wf-row" style="gap:5px;">
+                    <div class="wf-avatar lg"></div>
+                    <div>
+                      <div class="wf-list-title">Kavya Reddy</div>
+                      <div class="wf-row" style="gap:3px;margin-top:1px;">
+                        <div class="wf-blood-badge" style="width:14px;height:14px;font-size:5px;background:#555;">O−</div>
+                        <div class="wf-tag dark" style="font-size:4px;">VERIFIED</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div style="text-align:right;">
+                    <div class="wf-tag light">2.8 KM</div>
+                    <div style="font-size:5px;color:var(--text-mid);margin-top:2px;">ETA 15 min</div>
+                  </div>
+                </div>
+                <div class="wf-row" style="gap:5px;">
+                  <div class="wf-btn ghost" style="flex:1;font-size:6px;padding:4px;">📞 CALL</div>
+                  <div class="wf-btn" style="flex:2;font-size:6px;padding:4px;">💬 SECURE CHAT</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

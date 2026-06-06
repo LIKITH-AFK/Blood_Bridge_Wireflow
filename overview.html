@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Architecture & Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Information Architecture & User Flow</div>
+      <div class="section-meta">System overview · App structure · Navigation hierarchy</div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+      <div class="legend-item"><div class="legend-swatch" style="background:#1a1916"></div>Start/End node</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--wire-dark)"></div>Screen/State</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--wire-fill);"></div>Action/Decision</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:#fff;border-style:dashed"></div>Optional Flow</div>
+    </div>
+
+    <!-- IA Tree -->
+    <div class="screen" style="margin-bottom:32px;">
+      <div class="screen-label">INFORMATION ARCHITECTURE <span class="screen-num">IA-01</span></div>
+      <div style="padding:20px;background:#fff">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;">
+          <div class="ia-tree">
+            <div class="ia-root">📱 BloodLink App</div>
+            <div class="ia-l1">Onboarding</div>
+            <div class="ia-l2">Splash</div>
+            <div class="ia-l2">Carousel</div>
+            <div class="ia-l2">User Type</div>
+            <div class="ia-l1">Authentication</div>
+            <div class="ia-l2">Login</div>
+            <div class="ia-l2">Register</div>
+            <div class="ia-l2">OTP Verify</div>
+          </div>
+          <div class="ia-tree">
+            <div class="ia-root">🩸 Donor</div>
+            <div class="ia-l1">Dashboard</div>
+            <div class="ia-l1">Requests Nearby</div>
+            <div class="ia-l2">Request Detail</div>
+            <div class="ia-l2">Accept/Reject</div>
+            <div class="ia-l1">Donation History</div>
+            <div class="ia-l1">Health Profile</div>
+            <div class="ia-l1">Achievements</div>
+          </div>
+          <div class="ia-tree">
+            <div class="ia-root">🏥 Requester</div>
+            <div class="ia-l1">Dashboard</div>
+            <div class="ia-l1">Create Request</div>
+            <div class="ia-l1">Track Request</div>
+            <div class="ia-l2">Status Stages</div>
+            <div class="ia-l2">Donor Match</div>
+            <div class="ia-l1">Secure Chat</div>
+          </div>
+          <div class="ia-tree">
+            <div class="ia-root">👤 Guest</div>
+            <div class="ia-l1">Guest Home</div>
+            <div class="ia-l1">Search Blood</div>
+            <div class="ia-l1">Emergency Request</div>
+            <div class="ia-l2">Request ID</div>
+            <div class="ia-l2">Track by ID</div>
+          </div>
+          <div class="ia-tree">
+            <div class="ia-root">🏢 Organization</div>
+            <div class="ia-l1">Dashboard</div>
+            <div class="ia-l1">Create Camp</div>
+            <div class="ia-l1">Registrations</div>
+            <div class="ia-l1">Analytics</div>
+          </div>
+          <div class="ia-tree">
+            <div class="ia-root">🔔 Global</div>
+            <div class="ia-l1">Blood Camps</div>
+            <div class="ia-l2">Listing</div>
+            <div class="ia-l2">Details</div>
+            <div class="ia-l1">Notifications</div>
+            <div class="ia-l1">Profile</div>
+            <div class="ia-l2">Edit / Docs</div>
+            <div class="ia-l2">Privacy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Flow Diagram -->
+    <div class="screen" style="margin-bottom:32px;">
+      <div class="screen-label">MAIN USER FLOW DIAGRAM <span class="screen-num">FL-01</span></div>
+      <div style="padding:20px;background:#fff;overflow-x:auto;">
+        <div class="flow-title">App Entry → Module Selection → Core Flows</div>
+
+        <div class="flow-row">
+          <div class="flow-node start">APP OPEN</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node">Splash Screen</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node decision">New User?</div>
+          <div class="flow-arrow">YES →</div>
+          <div class="flow-node">Intro Carousel</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node">Choose Role</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node">Register → OTP</div>
+        </div>
+
+        <div class="flow-row" style="margin-left:200px">
+          <div class="flow-arrow">NO →</div>
+          <div class="flow-node">Login Screen</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node decision">Auth OK?</div>
+          <div class="flow-arrow">YES →</div>
+          <div class="flow-node">Route to Dashboard</div>
+        </div>
+
+        <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:16px;">
+          <div class="flow-title">Role-Based Routing</div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+            <div>
+              <div class="flow-node start" style="margin-bottom:6px;text-align:center;">DONOR</div>
+              <div class="flow-branch">
+                <div class="flow-node">Home Dashboard</div>
+                <div class="flow-node">Nearby Requests</div>
+                <div class="flow-node">Accept → Chat</div>
+                <div class="flow-node">Donate → History</div>
+              </div>
+            </div>
+            <div>
+              <div class="flow-node start" style="margin-bottom:6px;text-align:center;background:#444">REQUESTER</div>
+              <div class="flow-branch">
+                <div class="flow-node">Dashboard</div>
+                <div class="flow-node">Create Request</div>
+                <div class="flow-node">Verify → Approve</div>
+                <div class="flow-node">Donor Match</div>
+              </div>
+            </div>
+            <div>
+              <div class="flow-node start" style="margin-bottom:6px;text-align:center;background:#666">GUEST</div>
+              <div class="flow-branch">
+                <div class="flow-node">Guest Home</div>
+                <div class="flow-node">Search Blood</div>
+                <div class="flow-node">Emergency Req.</div>
+                <div class="flow-node">Track by ID</div>
+              </div>
+            </div>
+            <div>
+              <div class="flow-node start" style="margin-bottom:6px;text-align:center;background:#333">ORG</div>
+              <div class="flow-branch">
+                <div class="flow-node">Org Dashboard</div>
+                <div class="flow-node">Create Camp</div>
+                <div class="flow-node">Manage Regs.</div>
+                <div class="flow-node">Analytics</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency SOS Flow -->
+        <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:16px;">
+          <div class="flow-title">⚡ Emergency SOS Flow (Any Screen)</div>
+          <div class="flow-row">
+            <div class="flow-node start">SOS TAP</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node">Confirm Dialog</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node">Auto-fill Location</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node">Submit Emergency</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node">Notify Donors 5km</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node">Track Response</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Chat & Notifications</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Chat & Notifications</div>
+      <div class="section-meta">2 screens · Secure donor-requester chat · Notification center</div>
+    </div>
+    <div class="screen-grid">
+
+      <div class="screen">
+        <div class="screen-label">SECURE CHAT <span class="screen-num">CH-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar">
+            <div class="wf-row" style="gap:5px;">
+              <div class="wf-avatar"></div>
+              <div>
+                <div style="font-size:7px;font-weight:600;">Arun Mehta</div>
+                <div class="wf-row" style="gap:3px;">
+                  <div class="wf-tag dark" style="font-size:4px;">VERIFIED DONOR</div>
+                  <div style="width:5px;height:5px;border-radius:50%;background:#555;"></div>
+                </div>
+              </div>
+            </div>
+            <div class="wf-tag light">Ref: #BL-20241012</div>
+          </div>
+          <div class="wf-body" style="background:var(--wire-fill);justify-content:space-between;padding:6px;">
+            <div>
+              <div style="text-align:center;margin-bottom:6px;">
+                <div style="font-size:5px;color:var(--text-light);background:var(--wire-dark);display:inline-block;padding:2px 6px;border-radius:10px;">End-to-end encrypted · BloodLink verified</div>
+              </div>
+              <div style="margin-bottom:5px;">
+                <div style="background:#fff;border:0.5px solid var(--border);border-radius:6px 6px 6px 0;padding:5px 7px;max-width:80%;display:inline-block;">
+                  <div style="font-size:6px;">Hi, I've accepted your request. I'm 8 minutes away from NIMS.</div>
+                  <div style="font-size:5px;color:var(--text-light);margin-top:2px;">10:42 AM</div>
+                </div>
+              </div>
+              <div style="margin-bottom:5px;text-align:right;">
+                <div style="background:var(--accent);color:#fff;border-radius:6px 6px 0 6px;padding:5px 7px;max-width:80%;display:inline-block;">
+                  <div style="font-size:6px;">Thank you! Please ask for Cardiology ICU.</div>
+                  <div style="font-size:5px;opacity:0.7;margin-top:2px;">10:43 AM ✓✓</div>
+                </div>
+              </div>
+              <div>
+                <div style="background:#fff;border:0.5px solid var(--border);border-radius:6px 6px 6px 0;padding:5px 7px;max-width:80%;display:inline-block;">
+                  <div style="font-size:6px;">Got it. Will be there in 5 minutes.</div>
+                  <div style="font-size:5px;color:var(--text-light);margin-top:2px;">10:45 AM</div>
+                </div>
+              </div>
+            </div>
+            <div class="wf-row" style="gap:5px;background:#fff;border:1px solid var(--border);border-radius:3px;padding:4px;">
+              <div class="wf-icon"><span>📎</span></div>
+              <div style="flex:1;font-size:6px;color:var(--text-light);">Type a message...</div>
+              <div class="wf-btn" style="padding:3px 8px;font-size:6px;">SEND</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">NOTIFICATIONS <span class="screen-num">N-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Notifications</div><div style="font-size:6px;color:var(--text-light);">Mark all read</div></div>
+          <div class="wf-body" style="padding:0;">
+            <div style="padding:5px 8px 3px;background:var(--wire-fill);border-bottom:0.5px solid var(--border);">
+              <div style="font-size:5px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-light);">🚨 Emergency Requests</div>
+            </div>
+            <div style="padding:6px 8px;border-bottom:0.5px solid var(--border);background:#fff;">
+              <div class="wf-row" style="gap:5px;">
+                <div style="font-size:14px;">🩸</div>
+                <div style="flex:1;"><div style="font-size:7px;font-weight:500;">Urgent: O− needed near you</div><div style="font-size:5px;color:var(--text-mid);">NIMS Hospital · 1.2 km · 2 min ago</div></div>
+                <div style="width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;"></div>
+              </div>
+            </div>
+            <div style="padding:5px 8px 3px;background:var(--wire-fill);border-bottom:0.5px solid var(--border);">
+              <div style="font-size:5px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-light);">📋 Request Updates</div>
+            </div>
+            <div style="padding:6px 8px;border-bottom:0.5px solid var(--border);">
+              <div class="wf-row" style="gap:5px;">
+                <div style="font-size:14px;">✅</div>
+                <div style="flex:1;"><div style="font-size:7px;font-weight:500;">Your request #BL-20241012 approved</div><div style="font-size:5px;color:var(--text-mid);">Donors are being notified · 5 min ago</div></div>
+              </div>
+            </div>
+            <div style="padding:5px 8px 3px;background:var(--wire-fill);border-bottom:0.5px solid var(--border);">
+              <div style="font-size:5px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-light);">🗓 Camp Reminders</div>
+            </div>
+            <div style="padding:6px 8px;border-bottom:0.5px solid var(--border);">
+              <div class="wf-row" style="gap:5px;">
+                <div style="font-size:14px;">🗓</div>
+                <div style="flex:1;"><div style="font-size:7px;font-weight:500;">KIMS Blood Drive tomorrow!</div><div style="font-size:5px;color:var(--text-mid);">You're registered · Nov 15 · 9AM</div></div>
+              </div>
+            </div>
+            <div style="padding:5px 8px 3px;background:var(--wire-fill);border-bottom:0.5px solid var(--border);">
+              <div style="font-size:5px;font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:0.8px;color:var(--text-light);">🔐 Verification Updates</div>
+            </div>
+            <div style="padding:6px 8px;">
+              <div class="wf-row" style="gap:5px;">
+                <div style="font-size:14px;">🏅</div>
+                <div style="flex:1;"><div style="font-size:7px;font-weight:500;">Profile verified by BloodLink</div><div style="font-size:5px;color:var(--text-mid);">Verified Donor badge added · 1 hr ago</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-bottom-nav">
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Home</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Requests</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Camps</div></div>
+            <div class="wf-nav-item active"><div class="wf-nav-icon"></div><div class="wf-nav-label">Alerts</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Profile</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

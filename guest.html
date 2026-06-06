@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Guest User</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chat.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Guest User Module</div>
+      <div class="section-meta">5 screens · No login required · Emergency access</div>
+    </div>
+    <div class="screen-grid">
+
+      <div class="screen">
+        <div class="screen-label">GUEST HOME <span class="screen-num">G-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">BloodLink</div><div class="wf-tag light">GUEST</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div>
+              <div class="wf-hero" style="padding:10px;">
+                <div style="font-size:22px;margin-bottom:5px;">🩸</div>
+                <div style="font-size:9px;font-weight:600;margin-bottom:3px;">Need Blood Urgently?</div>
+                <div style="font-size:6px;color:var(--text-mid);">No account needed for emergencies</div>
+              </div>
+              <div style="height:8px;"></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+                <div class="wf-card" style="text-align:center;padding:10px;"><div style="font-size:18px;margin-bottom:4px;">🔍</div><div style="font-size:7px;font-weight:500;">Search Blood</div></div>
+                <div class="wf-card" style="text-align:center;padding:10px;border:1.5px solid var(--accent);background:var(--accent);color:#fff;"><div style="font-size:18px;margin-bottom:4px;">🚨</div><div style="font-size:7px;font-weight:500;">Emergency SOS</div></div>
+                <div class="wf-card" style="text-align:center;padding:10px;"><div style="font-size:18px;margin-bottom:4px;">🏦</div><div style="font-size:7px;font-weight:500;">Blood Banks</div></div>
+                <div class="wf-card" style="text-align:center;padding:10px;"><div style="font-size:18px;margin-bottom:4px;">🗓</div><div style="font-size:7px;font-weight:500;">Donation Camps</div></div>
+              </div>
+            </div>
+            <div class="wf-card" style="background:var(--wire-dark);text-align:center;">
+              <div style="font-size:6px;color:var(--text-mid);margin-bottom:4px;">Create account for full access</div>
+              <div class="wf-btn" style="font-size:6px;">SIGN UP FREE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">SEARCH BLOOD <span class="screen-num">G-02</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">← Search Blood</div></div>
+          <div class="wf-body">
+            <div class="wf-card">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;">
+                <div><div class="wf-input-label">Blood Group</div><div class="wf-input" style="display:flex;justify-content:space-between;"><span>O Negative</span><span>▾</span></div></div>
+                <div><div class="wf-input-label">Location</div><div class="wf-input" style="display:flex;justify-content:space-between;"><span>Hyderabad</span><span>📍</span></div></div>
+              </div>
+              <div style="margin-top:5px;" class="wf-btn">SEARCH</div>
+            </div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:4px;">Results (3 found)</div>
+            <div class="wf-col" style="gap:5px;">
+              <div class="wf-list-item"><div style="font-size:10px;">🏦</div><div class="wf-list-text"><div class="wf-list-title">Hyderabad Blood Bank</div><div class="wf-list-sub">0.8 km · O− Available: 12 units</div></div><div class="wf-tag dark">AVAIL</div></div>
+              <div class="wf-list-item"><div style="font-size:10px;">🏦</div><div class="wf-list-text"><div class="wf-list-title">NIMS Blood Centre</div><div class="wf-list-sub">1.1 km · O− Available: 5 units</div></div><div class="wf-tag dark">AVAIL</div></div>
+              <div class="wf-list-item"><div style="font-size:10px;">🏦</div><div class="wf-list-text"><div class="wf-list-title">Apollo Blood Bank</div><div class="wf-list-sub">2.4 km · O− Available: 8 units</div></div><div class="wf-tag mid">LIMITED</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">GUEST EMERGENCY REQUEST <span class="screen-num">G-03</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar" style="background:var(--accent);"><div class="wf-appbar-title" style="color:#fff;">🚨 Emergency Request</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div class="wf-col" style="gap:5px;flex:1;overflow:hidden;">
+              <div class="wf-card" style="border-color:var(--accent);background:var(--wire-dark);">
+                <div style="font-size:6px;color:var(--text-mid);">⚡ No registration required for emergencies</div>
+              </div>
+              <div><div class="wf-input-label">Patient Name</div><div class="wf-input">Full name</div></div>
+              <div><div class="wf-input-label">Blood Group Needed</div><div class="wf-input" style="display:flex;justify-content:space-between;"><span>Select blood group</span><span>▾</span></div></div>
+              <div><div class="wf-input-label">Hospital Name</div><div class="wf-input">Hospital name</div></div>
+              <div><div class="wf-input-label">Your Contact Number</div><div class="wf-input">+91 XXXXXXXXXX</div></div>
+              <div class="wf-card" style="border:1px dashed var(--border-dark);text-align:center;padding:8px;">
+                <div style="font-size:7px;">📎 Upload Medical Proof</div>
+                <div style="font-size:5px;color:var(--text-light);">Optional but speeds up verification</div>
+              </div>
+            </div>
+            <div class="wf-btn" style="background:var(--accent);">🚨 SUBMIT EMERGENCY REQUEST</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">REQUEST ID GENERATED <span class="screen-num">G-04</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Request Submitted</div></div>
+          <div class="wf-body" style="justify-content:center;align-items:center;text-align:center;gap:10px;">
+            <div style="font-size:32px;">✅</div>
+            <div>
+              <div style="font-size:10px;font-weight:600;margin-bottom:4px;">Request Submitted!</div>
+              <div style="font-size:6px;color:var(--text-mid);">Your emergency request is being processed</div>
+            </div>
+            <div class="wf-card" style="width:100%;text-align:center;">
+              <div style="font-size:6px;color:var(--text-light);margin-bottom:4px;">Your Request ID</div>
+              <div style="font-size:18px;font-weight:700;font-family:'IBM Plex Mono',monospace;letter-spacing:2px;">BL-20241012</div>
+              <div style="font-size:5px;color:var(--text-light);margin-top:3px;">Save this to track your request</div>
+            </div>
+            <div class="wf-col" style="width:100%;gap:5px;">
+              <div class="wf-btn">TRACK REQUEST</div>
+              <div class="wf-btn ghost">📋 COPY ID</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-label">GUEST TRACKING <span class="screen-num">G-05</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Track Request</div></div>
+          <div class="wf-body" style="justify-content:space-between;">
+            <div class="wf-col" style="gap:6px;">
+              <div class="wf-card">
+                <div class="wf-input-label">Enter Request ID</div>
+                <div class="wf-row" style="gap:5px;">
+                  <div class="wf-input" style="flex:1;font-family:'IBM Plex Mono',monospace;">BL-20241012</div>
+                  <div class="wf-btn" style="padding:5px 8px;font-size:6px;">TRACK</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-row" style="justify-content:space-between;margin-bottom:6px;">
+                  <div><div style="font-size:7px;font-weight:600;">#BL-20241012</div><div style="font-size:5px;color:var(--text-mid);">O− · 2 Units · NIMS Hospital</div></div>
+                  <div class="wf-tag dark">LIVE</div>
+                </div>
+                <div class="wf-col" style="gap:2px;">
+                  <div class="wf-step-row"><div class="wf-step-dot done"></div><div class="wf-list-sub">Submitted</div></div>
+                  <div class="wf-step-line"></div>
+                  <div class="wf-step-row"><div class="wf-step-dot done"></div><div class="wf-list-sub">Approved</div></div>
+                  <div class="wf-step-line"></div>
+                  <div class="wf-step-row"><div class="wf-step-dot active"></div><div class="wf-list-sub" style="color:var(--accent);">Donor En Route</div></div>
+                  <div class="wf-step-line" style="background:var(--border);"></div>
+                  <div class="wf-step-row"><div class="wf-step-dot"></div><div class="wf-list-sub" style="color:var(--text-light);">Completed</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="wf-card" style="text-align:center;background:var(--wire-dark);">
+              <div style="font-size:6px;color:var(--text-mid);margin-bottom:3px;">Create account to get real-time alerts</div>
+              <div class="wf-btn ghost" style="font-size:6px;">CREATE FREE ACCOUNT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

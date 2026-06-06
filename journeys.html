@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – User Journeys</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chats.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">User Journey Maps</div>
+      <div class="section-meta">3 journeys · Emergency SOS · Guest Flow · Donor Acceptance</div>
+    </div>
+
+    <!-- Journey 1: Emergency SOS -->
+    <div class="screen" style="margin-bottom:24px;">
+      <div class="screen-label">EMERGENCY SOS JOURNEY <span class="screen-num">J-01</span></div>
+      <div style="padding:16px;background:#fff;">
+        <div style="display:flex;gap:0;overflow-x:auto;padding-bottom:8px;">
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">1</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Any Screen</div>
+            <div style="font-size:5px;color:var(--text-mid);">User taps floating SOS button</div>
+            <div class="wf-tag dark" style="margin-top:4px;">TRIGGER</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">2</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Confirm Dialog</div>
+            <div style="font-size:5px;color:var(--text-mid);">Confirm intent. 5-second timeout.</div>
+            <div class="wf-tag mid" style="margin-top:4px;">MODAL</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">3</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Auto-fill Form</div>
+            <div style="font-size:5px;color:var(--text-mid);">GPS location + profile data auto-filled</div>
+            <div class="wf-tag light" style="margin-top:4px;">AUTO</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">4</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Submit & Broadcast</div>
+            <div style="font-size:5px;color:var(--text-mid);">Notify donors within 5km radius</div>
+            <div class="wf-tag dark" style="margin-top:4px;">BROADCAST</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">5</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Donor Accepts</div>
+            <div style="font-size:5px;color:var(--text-mid);">Push notification to requester</div>
+            <div class="wf-tag mid" style="margin-top:4px;">NOTIFY</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;font-size:10px;">✓</div>
+            <div style="font-size:7px;font-weight:600;margin-bottom:2px;">Chat & Complete</div>
+            <div style="font-size:5px;color:var(--text-mid);">Secure chat opened, ETA tracked</div>
+            <div class="wf-tag dark" style="margin-top:4px;">COMPLETE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Journey 2: Guest -->
+    <div class="screen" style="margin-bottom:24px;">
+      <div class="screen-label">GUEST USER JOURNEY <span class="screen-num">J-02</span></div>
+      <div style="padding:16px;background:#fff;">
+        <div style="display:flex;gap:0;overflow-x:auto;padding-bottom:8px;">
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">1</div>
+            <div style="font-size:7px;font-weight:600;">App Open</div>
+            <div style="font-size:5px;color:var(--text-mid);">Tap "Guest" on role screen</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">2</div>
+            <div style="font-size:7px;font-weight:600;">Guest Home</div>
+            <div style="font-size:5px;color:var(--text-mid);">Search / SOS / Blood Banks</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">3</div>
+            <div style="font-size:7px;font-weight:600;">Emergency Form</div>
+            <div style="font-size:5px;color:var(--text-mid);">Fill basic patient info</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">4</div>
+            <div style="font-size:7px;font-weight:600;">Get Request ID</div>
+            <div style="font-size:5px;color:var(--text-mid);">Unique ID for tracking</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:#555;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">5</div>
+            <div style="font-size:7px;font-weight:600;">Track Request</div>
+            <div style="font-size:5px;color:var(--text-mid);">Enter ID to check status</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:#555;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">✨</div>
+            <div style="font-size:7px;font-weight:600;">Upsell</div>
+            <div style="font-size:5px;color:var(--text-mid);">Prompted to create account</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Journey 3: Donor Acceptance -->
+    <div class="screen" style="margin-bottom:24px;">
+      <div class="screen-label">DONOR ACCEPTANCE JOURNEY <span class="screen-num">J-03</span></div>
+      <div style="padding:16px;background:#fff;">
+        <div style="display:flex;gap:0;overflow-x:auto;padding-bottom:8px;">
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">1</div>
+            <div style="font-size:7px;font-weight:600;">Push Notification</div>
+            <div style="font-size:5px;color:var(--text-mid);">Donor receives urgent alert</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">2</div>
+            <div style="font-size:7px;font-weight:600;">View Request</div>
+            <div style="font-size:5px;color:var(--text-mid);">Patient info, hospital, distance</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">3</div>
+            <div style="font-size:7px;font-weight:600;">Accept</div>
+            <div style="font-size:5px;color:var(--text-mid);">Tap ACCEPT, notify requester</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">4</div>
+            <div style="font-size:7px;font-weight:600;">Secure Chat</div>
+            <div style="font-size:5px;color:var(--text-mid);">Coordinate with requester</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">5</div>
+            <div style="font-size:7px;font-weight:600;">Arrive & Donate</div>
+            <div style="font-size:5px;color:var(--text-mid);">Hospital confirms donation</div>
+          </div>
+          <div style="display:flex;align-items:center;padding:0 4px;color:var(--border-dark);font-size:14px;padding-bottom:20px;">→</div>
+          <div style="flex-shrink:0;width:120px;text-align:center;">
+            <div style="width:32px;height:32px;border-radius:50%;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 5px;">🏅</div>
+            <div style="font-size:7px;font-weight:600;">Badge Earned</div>
+            <div style="font-size:5px;color:var(--text-mid);">Achievement unlocked, history updated</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

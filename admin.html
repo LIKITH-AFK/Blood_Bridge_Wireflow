@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chats.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Admin Web Dashboard</div>
+      <div class="section-meta">4 screens · Desktop layout · Management & analytics</div>
+    </div>
+    <div class="screen-grid wide">
+
+      <!-- Admin Login -->
+      <div class="screen">
+        <div class="screen-label">ADMIN LOGIN <span class="screen-num">AD-01</span></div>
+        <div class="desktop-frame">
+          <div class="wf-body" style="justify-content:center;align-items:center;background:var(--wire-fill);">
+            <div style="width:200px;padding:20px;background:#fff;border:1px solid var(--border);border-radius:4px;text-align:center;">
+              <div class="wf-logo-block" style="margin:0 auto 8px;"><span>⊕</span></div>
+              <div style="font-size:9px;font-weight:600;margin-bottom:2px;">BloodLink Admin</div>
+              <div style="font-size:6px;color:var(--text-light);margin-bottom:12px;">Authorized access only</div>
+              <div class="wf-col" style="gap:5px;text-align:left;">
+                <div><div class="wf-input-label">Admin Email</div><div class="wf-input">admin@bloodlink.in</div></div>
+                <div><div class="wf-input-label">Password</div><div class="wf-input">••••••••</div></div>
+              </div>
+              <div class="wf-btn" style="margin-top:10px;width:100%;">LOGIN TO DASHBOARD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Dashboard -->
+      <div class="screen">
+        <div class="screen-label">ADMIN DASHBOARD <span class="screen-num">AD-02</span></div>
+        <div class="desktop-frame">
+          <div class="wf-top-d">
+            <div class="wf-logo-block" style="width:18px;height:18px;border-radius:2px;flex-shrink:0;"><span style="font-size:7px;">⊕</span></div>
+            <div class="wf-top-d-title">BloodLink Admin</div>
+            <div style="font-size:6px;color:var(--text-light);">admin@bloodlink.in</div>
+            <div class="wf-avatar"></div>
+          </div>
+          <div style="display:flex;flex:1;overflow:hidden;">
+            <div class="wf-sidebar-d">
+              <div class="wf-sidebar-item active"><div class="wf-icon" style="margin:0 auto 2px;"><span>📊</span></div><span>Dashboard</span></div>
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto 2px;"><span>✓</span></div><span>Verify</span></div>
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto 2px;"><span>📋</span></div><span>Requests</span></div>
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto 2px;"><span>📈</span></div><span>Analytics</span></div>
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto 2px;"><span>👥</span></div><span>Users</span></div>
+            </div>
+            <div style="flex:1;padding:8px;overflow:hidden;background:#fff;">
+              <div style="display:flex;gap:6px;margin-bottom:8px;">
+                <div class="wf-stat-card"><div class="wf-stat-num">4,821</div><div class="wf-stat-label">Total Users</div></div>
+                <div class="wf-stat-card"><div class="wf-stat-num">1,243</div><div class="wf-stat-label">Active Donors</div></div>
+                <div class="wf-stat-card"><div class="wf-stat-num">28</div><div class="wf-stat-label">Pending Verif.</div></div>
+                <div class="wf-stat-card"><div class="wf-stat-num">7</div><div class="wf-stat-label">Active Requests</div></div>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <div style="flex:2;">
+                  <div style="font-size:6px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">DONATIONS PER MONTH</div>
+                  <div class="wf-chart" style="height:50px;">
+                    <div class="wf-bar" style="height:30%;"></div>
+                    <div class="wf-bar" style="height:50%;"></div>
+                    <div class="wf-bar" style="height:40%;"></div>
+                    <div class="wf-bar" style="height:70%;"></div>
+                    <div class="wf-bar" style="height:55%;"></div>
+                    <div class="wf-bar" style="height:80%;background:var(--accent);"></div>
+                  </div>
+                </div>
+                <div style="flex:1;">
+                  <div style="font-size:6px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">BLOOD GROUP DEMAND</div>
+                  <div class="wf-map" style="height:50px;border-style:dashed;"><span>[ DONUT CHART ]</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verification Management -->
+      <div class="screen">
+        <div class="screen-label">VERIFICATION MANAGEMENT <span class="screen-num">AD-03</span></div>
+        <div class="desktop-frame">
+          <div class="wf-top-d">
+            <div class="wf-top-d-title">Verification Management</div>
+            <div class="wf-tag dark">28 PENDING</div>
+          </div>
+          <div style="display:flex;flex:1;overflow:hidden;">
+            <div class="wf-sidebar-d">
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto;"><span style="font-size:6px;">⊕</span></div></div>
+              <div class="wf-sidebar-item active"><div class="wf-icon" style="margin:0 auto 2px;"><span>✓</span></div><span>Verify</span></div>
+              <div class="wf-sidebar-item"><div class="wf-icon" style="margin:0 auto 2px;"><span>📋</span></div><span>Reqs</span></div>
+            </div>
+            <div style="flex:1;padding:8px;background:#fff;overflow:hidden;">
+              <div class="wf-seg" style="margin-bottom:6px;">
+                <div class="wf-seg-item active">Donors (14)</div>
+                <div class="wf-seg-item">Requests (8)</div>
+                <div class="wf-seg-item">Organizations (6)</div>
+              </div>
+              <table class="wf-table">
+                <tr><th>Name</th><th>Type</th><th>Submitted</th><th>Docs</th><th>Action</th></tr>
+                <tr>
+                  <td>Ravi Kumar</td>
+                  <td><div class="wf-tag dark">DONOR</div></td>
+                  <td>2 hrs ago</td>
+                  <td><div class="wf-tag mid">2 DOCS</div></td>
+                  <td>
+                    <div style="display:flex;gap:3px;">
+                      <div class="wf-btn" style="padding:2px 5px;font-size:4px;">APPROVE</div>
+                      <div class="wf-btn ghost" style="padding:2px 5px;font-size:4px;">REJECT</div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ananya Singh</td>
+                  <td><div class="wf-tag dark">DONOR</div></td>
+                  <td>4 hrs ago</td>
+                  <td><div class="wf-tag mid">3 DOCS</div></td>
+                  <td>
+                    <div style="display:flex;gap:3px;">
+                      <div class="wf-btn" style="padding:2px 5px;font-size:4px;">APPROVE</div>
+                      <div class="wf-btn ghost" style="padding:2px 5px;font-size:4px;">REJECT</div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>KIMS Hospitals</td>
+                  <td><div class="wf-tag light">ORG</div></td>
+                  <td>1 day ago</td>
+                  <td><div class="wf-tag mid">5 DOCS</div></td>
+                  <td>
+                    <div style="display:flex;gap:3px;">
+                      <div class="wf-btn" style="padding:2px 5px;font-size:4px;">APPROVE</div>
+                      <div class="wf-btn ghost" style="padding:2px 5px;font-size:4px;">MORE INFO</div>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Analytics -->
+      <div class="screen">
+        <div class="screen-label">ANALYTICS DASHBOARD <span class="screen-num">AD-04</span></div>
+        <div class="desktop-frame">
+          <div class="wf-top-d"><div class="wf-top-d-title">Analytics</div><div class="wf-chip">Last 30 days ▾</div></div>
+          <div style="display:flex;flex:1;overflow:hidden;">
+            <div class="wf-sidebar-d">
+              <div class="wf-sidebar-item"><span style="font-size:8px;">⊕</span></div>
+              <div class="wf-sidebar-item"><span style="font-size:6px;">📊</span></div>
+              <div class="wf-sidebar-item active"><span style="font-size:6px;">📈</span></div>
+            </div>
+            <div style="flex:1;padding:8px;background:#fff;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;">
+              <div>
+                <div style="font-size:5px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">DONATIONS / MONTH</div>
+                <div class="wf-chart" style="height:45px;">
+                  <div class="wf-bar" style="height:40%;"></div>
+                  <div class="wf-bar" style="height:60%;"></div>
+                  <div class="wf-bar" style="height:50%;"></div>
+                  <div class="wf-bar" style="height:75%;"></div>
+                  <div class="wf-bar" style="height:65%;"></div>
+                  <div class="wf-bar" style="height:85%;background:var(--accent);"></div>
+                </div>
+              </div>
+              <div>
+                <div style="font-size:5px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">USER GROWTH</div>
+                <div class="wf-chart" style="height:45px;">
+                  <div class="wf-bar" style="height:20%;"></div>
+                  <div class="wf-bar" style="height:35%;"></div>
+                  <div class="wf-bar" style="height:50%;"></div>
+                  <div class="wf-bar" style="height:60%;"></div>
+                  <div class="wf-bar" style="height:75%;"></div>
+                  <div class="wf-bar" style="height:90%;background:var(--accent);"></div>
+                </div>
+              </div>
+              <div>
+                <div style="font-size:5px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">BLOOD GROUP DEMAND</div>
+                <div class="wf-map" style="height:45px;"><span>[ PIE CHART ]</span></div>
+              </div>
+              <div>
+                <div style="font-size:5px;font-weight:600;margin-bottom:3px;font-family:'IBM Plex Mono',monospace;">REQUEST SUCCESS RATE</div>
+                <div style="display:flex;flex-direction:column;gap:3px;">
+                  <div style="display:flex;align-items:center;gap:4px;"><div style="font-size:5px;width:20px;text-align:right;">O−</div><div class="wf-progress" style="flex:1;"><div class="wf-progress-fill" style="width:92%;"></div></div><div style="font-size:5px;">92%</div></div>
+                  <div style="display:flex;align-items:center;gap:4px;"><div style="font-size:5px;width:20px;text-align:right;">AB+</div><div class="wf-progress" style="flex:1;"><div class="wf-progress-fill" style="width:78%;"></div></div><div style="font-size:5px;">78%</div></div>
+                  <div style="display:flex;align-items:center;gap:4px;"><div style="font-size:5px;width:20px;text-align:right;">B+</div><div class="wf-progress" style="flex:1;"><div class="wf-progress-fill" style="width:95%;"></div></div><div style="font-size:5px;">95%</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

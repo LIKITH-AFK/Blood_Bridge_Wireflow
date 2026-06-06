@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodLink – Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div>
+    <div class="logo">BloodLink ⊕</div>
+    <div class="subtitle">Smart Emergency Blood Donation Network — Wireframe System</div>
+  </div>
+  <div class="header-tag">LO-FI · v1.0 · GRAYSCALE</div>
+</header>
+
+<div class="workspace">
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Overview</div>
+      <a class="sidebar-item" href="overview.html"><div class="dot"></div>Architecture & Flow</a>
+      <a class="sidebar-item" href="onboarding.html"><div class="dot"></div>Onboarding & Auth</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modules</div>
+      <a class="sidebar-item" href="donor.html"><div class="dot"></div>Donor Module</a>
+      <a class="sidebar-item" href="requester.html"><div class="dot"></div>Requester Module</a>
+      <a class="sidebar-item" href="guest.html"><div class="dot"></div>Guest User</a>
+      <a class="sidebar-item" href="organization.html"><div class="dot"></div>Organization</a>
+      <a class="sidebar-item" href="camps.html"><div class="dot"></div>Blood Camps</a>
+      <a class="sidebar-item" href="chats.html"><div class="dot"></div>Chat & Notifications</a>
+      <a class="sidebar-item" href="profile.html"><div class="dot"></div>Profile</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Admin</div>
+      <a class="sidebar-item" href="admin.html"><div class="dot"></div>Web Dashboard</a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Journeys</div>
+      <a class="sidebar-item" href="journeys.html"><div class="dot"></div>User Journeys</a>
+    </div>
+  </nav>
+
+  <main class="canvas">
+    <div class="section-header">
+      <div class="section-title">Profile Module</div>
+      <div class="section-meta">1 screen · User info · Settings · Documents</div>
+    </div>
+    <div class="screen-grid">
+
+      <div class="screen">
+        <div class="screen-label">PROFILE SCREEN <span class="screen-num">P-01</span></div>
+        <div class="phone-frame">
+          <div class="wf-status-bar"><span>9:41</span><span>●●● ▌ 🔋</span></div>
+          <div class="wf-appbar"><div class="wf-appbar-title">Profile</div><div class="wf-tag dark">EDIT</div></div>
+          <div class="wf-body" style="padding:0;">
+            <div style="padding:12px 10px;text-align:center;background:var(--wire-fill);border-bottom:1px solid var(--border);">
+              <div class="wf-avatar lg" style="margin:0 auto 6px;"></div>
+              <div style="font-size:10px;font-weight:600;">Ravi Kumar</div>
+              <div class="wf-row" style="justify-content:center;gap:5px;margin-top:3px;">
+                <div class="wf-blood-badge" style="width:20px;height:20px;font-size:7px;">B+</div>
+                <div class="wf-tag dark">VERIFIED DONOR</div>
+              </div>
+            </div>
+            <div style="padding:6px 10px;">
+              <div class="wf-list-item">
+                <div style="font-size:10px;">✏️</div>
+                <div class="wf-list-text"><div class="wf-list-title">Edit Profile</div><div class="wf-list-sub">Name, contact, address</div></div>
+                <div style="font-size:8px;color:var(--text-light);">›</div>
+              </div>
+              <div class="wf-list-item">
+                <div style="font-size:10px;">🩺</div>
+                <div class="wf-list-text"><div class="wf-list-title">Health Records</div><div class="wf-list-sub">Blood tests, eligibility status</div></div>
+                <div style="font-size:8px;color:var(--text-light);">›</div>
+              </div>
+              <div class="wf-list-item">
+                <div style="font-size:10px;">📄</div>
+                <div class="wf-list-text"><div class="wf-list-title">Documents</div><div class="wf-list-sub">ID proof, medical docs</div></div>
+                <div style="font-size:8px;color:var(--text-light);">›</div>
+              </div>
+              <div class="wf-list-item">
+                <div style="font-size:10px;">🔒</div>
+                <div class="wf-list-text"><div class="wf-list-title">Privacy Settings</div><div class="wf-list-sub">Data, visibility, notifications</div></div>
+                <div style="font-size:8px;color:var(--text-light);">›</div>
+              </div>
+              <div class="wf-list-item" style="margin-top:8px;">
+                <div style="font-size:10px;">🚪</div>
+                <div class="wf-list-text"><div class="wf-list-title" style="color:var(--text-light);">Logout</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-bottom-nav">
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Home</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Requests</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Camps</div></div>
+            <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-label">Alerts</div></div>
+            <div class="wf-nav-item active"><div class="wf-nav-icon"></div><div class="wf-nav-label">Profile</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
